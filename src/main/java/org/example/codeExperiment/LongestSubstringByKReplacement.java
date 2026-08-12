@@ -12,9 +12,11 @@ public class LongestSubstringByKReplacement implements CodeSnippet {
 
     /**
      * Gives length of longest repeating substring By Replacing k distinct character
+     * Given a string s and an integer k, you can replace at most k characters.
+     * Return the length of the longest substring containing the same letter after performing at most k replacements.
      * @param str, k
      * @input s = "AABABBA" k = 1
-     * @output 5
+     * @output 4
      * **/
     public LongestSubstringByKReplacement(String str, int k) {
         this.str = str;
@@ -50,7 +52,7 @@ public class LongestSubstringByKReplacement implements CodeSnippet {
     @Override
     public Object OptimalSolutionPro() {
         //BinarySearch Answer Approach
-//        AABABBA
+        // AABABBA
         int lo = 1;
         int hi = str.length();
         int ans = 0;

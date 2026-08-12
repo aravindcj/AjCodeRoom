@@ -8,22 +8,26 @@ import java.util.Set;
 
 public class LongestConsecutiveSequence implements CodeSnippet {
 
-    int[] nums ;
-
-    public LongestConsecutiveSequence(int[] nums){
-        this.nums = nums;
+    int[] numbs ;
+/**
+ * Given an unsorted array of integers nums, return the length of the longest consecutive elements sequence.
+ * @input Input: numbs = [100,4,200,1,3,2]
+ * @output Output: 4
+ **/
+ public LongestConsecutiveSequence(int[] numbs){
+        this.numbs = numbs;
     }
 
     @Override
     public Object BruteForceApproach() {
-        Arrays.sort(nums);
+        Arrays.sort(numbs);
         int count = 1;
         int max = 1;
-        for(int i =1; i<nums.length; i++){
-            if(nums[i-1] == nums[i]){
+        for(int i =1; i<numbs.length; i++){
+            if(numbs[i-1] == numbs[i]){
                 continue;
             }
-            if(nums[i-1]+1 == nums[i]){
+            if(numbs[i-1]+1 == numbs[i]){
                 count++;
             }else{
                 count = 1;
@@ -39,7 +43,7 @@ public class LongestConsecutiveSequence implements CodeSnippet {
         int count = 1;
         int max = 0;
 
-        for(int num : nums){
+        for(int num : numbs){
             numSet.add(num);
         }
 
